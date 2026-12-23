@@ -1,0 +1,6 @@
+order_id,customer_id,order_date,order_status
+1001,1,2025-04-02,Delivered
+1002,2,2025-04-04,Delivered
+1003,3,2025-04-07,Delivered
+1004,1,2025-04-12,Delivered
+1005,4,2025-04-15,Cancelled
